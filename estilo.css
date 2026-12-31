@@ -37,3 +37,6 @@ footer a{color:var(--crema)}
 .texto li+li{margin-top:8px}
 @media(max-width:720px){.texto section{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.pie{display:flex;flex-wrap:wrap;gap:0 24px}
+.pie a{display:inline-flex;align-items:center;min-height:44px}
